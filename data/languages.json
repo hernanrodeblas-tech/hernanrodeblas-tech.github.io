@@ -1,0 +1,38 @@
+{
+    "source":  "GitHub languages API, public repositories of hernanrodeblas-tech",
+    "repos":  5,
+    "updated":  "2026-12-17",
+    "languages":  [
+                      {
+                          "name":  "C#",
+                          "bytes":  1012960
+                      },
+                      {
+                          "name":  "C++",
+                          "bytes":  205206
+                      },
+                      {
+                          "name":  "C",
+                          "bytes":  53272
+                      },
+                      {
+                          "name":  "GDScript",
+                          "bytes":  47918
+                      },
+                      {
+                          "name":  "PowerShell",
+                          "bytes":  12311
+                      },
+                      {
+                          "name":  "other",
+                          "bytes":  30896,
+                          "includes":  [
+                                           "Inno Setup",
+                                           "CSS",
+                                           "Python",
+                                           "Shell",
+                                           "Batchfile"
+                                       ]
+                      }
+                  ]
+}

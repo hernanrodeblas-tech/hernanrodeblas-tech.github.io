@@ -1,0 +1,103 @@
+{
+  "projects": [
+    {
+      "id": "lamek-eq",
+      "name": "Lamek EQ",
+      "featured": true,
+      "image": { "es": "assets/projects/lamek-eq-light.png", "en": "assets/projects/lamek-eq-light-en.png" },
+      "imageDark": { "es": "assets/projects/lamek-eq-dark.png", "en": "assets/projects/lamek-eq-dark-en.png" },
+      "imageAlt": {
+        "es": "Ventana principal de Lamek EQ con las salidas de audio, el modo de sonido y la gráfica del ecualizador",
+        "en": "Lamek EQ main window with the audio outputs, the sound mode and the equalizer graph"
+      },
+      "summary": {
+        "es": "Ecualizador libre y de código abierto para todo Windows: corrección automática de auriculares por marca y modelo (AutoEQ y squig.link), modos de sonido, graves y sonido 3D. Sin suscripciones ni funciones bloqueadas.",
+        "en": "A free, open-source equalizer for all of Windows: automatic headphone correction by brand and model (AutoEQ and squig.link), sound modes, bass and 3D sound. No subscriptions, nothing locked."
+      },
+      "tags": ["C#", ".NET 8", "WPF", "Equalizer APO", "DSP"],
+      "links": [
+        { "type": "site", "url": "https://hernanrodeblas-tech.github.io/lamek-eq/" },
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/lamek-eq" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/lamek-eq/releases/latest" }
+      ]
+    },
+    {
+      "id": "antichamber-vr",
+      "name": "Antichamber VR",
+      "mark": "AC",
+      "badge": "VR",
+      "image": "assets/projects/antichamber-vr.webp",
+      "imageFocus": { "x": 0.597, "y": 0.391 },
+      "imageAlt": {
+        "es": "Antichamber en VR: un pasillo blanco con una ventana que muestra otra sala con profundidad real y un cubo negro flotando",
+        "en": "Antichamber in VR: a white corridor with a window showing another room with real depth, and a floating black cube"
+      },
+      "summary": {
+        "es": "Mod de VR no oficial para Antichamber: seguimiento 6DoF, roomscale, controles de movimiento y un lanzador de ajustes. Es un d3d9.dll que no toca ningún archivo del juego, y funciona también en el Steam Frame sin PC.",
+        "en": "An unofficial VR mod for Antichamber: 6DoF tracking, roomscale, motion controls and a settings launcher. It is a d3d9.dll that leaves every game file untouched, and it also runs on the Steam Frame without a PC."
+      },
+      "tags": ["C++", "Direct3D 9 / 11", "OpenVR", ".NET 8"],
+      "links": [
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/antichamber-vr" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/antichamber-vr/releases" }
+      ]
+    },
+    {
+      "id": "idols-of-ash-vr",
+      "name": "Idols of Ash VR",
+      "mark": "IA",
+      "badge": "VR",
+      "image": "assets/projects/idols-of-ash-vr.webp",
+      "imagePosition": "left center",
+      "imageAlt": {
+        "es": "Portada de Idols of Ash VR: el título a la izquierda y una sala de ídolos de piedra vista en VR a la derecha",
+        "en": "Idols of Ash VR cover: the title on the left and a hall of stone idols seen in VR on the right"
+      },
+      "summary": {
+        "es": "Mod de VR para Idols of Ash: 6DoF, roomscale y un gancho que se lanza con un gesto real. Se trepa por la cuerda a mano. Aprovecha el OpenXR que ya trae Godot, sin parchear el juego.",
+        "en": "A VR mod for Idols of Ash: 6DoF, roomscale and a grappling hook you throw with a real gesture. You climb the rope by hand. It uses the OpenXR support Godot already ships, without patching the game."
+      },
+      "tags": ["GDScript", "Godot 4", "OpenXR"],
+      "links": [
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/IdolsOfAsh-VR" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/IdolsOfAsh-VR/releases" }
+      ]
+    },
+    {
+      "id": "torn-locomotion-fix",
+      "name": "Torn locomotion fix",
+      "mark": "TL",
+      "badge": "VR",
+      "summary": {
+        "es": "Controles de VR modernos para Torn: locomoción suave en 360° con el stick izquierdo, giro por pasos con el derecho, el doble de velocidad al caminar y modo sentado.",
+        "en": "Modern VR controls for Torn: smooth 360° locomotion on the left stick, snap turn on the right one, twice the walking speed and a seated mode."
+      },
+      "tags": ["C#", "Unreal Engine", "SteamVR"],
+      "links": [
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/Torn-locomotion-fix-mod" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/Torn-locomotion-fix-mod/releases" }
+      ]
+    },
+    {
+      "id": "hopecore-vr",
+      "name": "HOPECORE VR",
+      "mark": "HC",
+      "badge": "VR",
+      "image": "assets/projects/hopecore-vr.webp",
+      "imagePosition": "55% center",
+      "imageAlt": {
+        "es": "Escena del juego en VR: un personaje sentado en un banco junto a una farola, ante espirales naranjas y verdes",
+        "en": "In-game VR scene: a character sitting on a bench by a street lamp, in front of orange and green spirals"
+      },
+      "summary": {
+        "es": "Mod de VR 6DoF para «Control, I'm Not Coming Back», un juego narrativo en Unity sin soporte de VR. Cámara resincronizada cada fotograma, interfaz convertida a 3D y física suavizada a 90 Hz. Jugado de principio a fin con el visor.",
+        "en": "A 6DoF VR mod for “Control, I'm Not Coming Back”, a narrative Unity game with no VR support. The camera is resynced every frame, the interface is moved into 3D and physics is smoothed for 90 Hz. Played start to finish in the headset."
+      },
+      "tags": ["C#", "Unity", "BepInEx", "SteamVR"],
+      "links": [
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/hopecore-vr-mod" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/hopecore-vr-mod/releases" }
+      ]
+    }
+  ]
+}

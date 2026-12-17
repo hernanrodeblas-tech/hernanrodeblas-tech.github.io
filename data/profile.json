@@ -1,0 +1,75 @@
+{
+  "max": 5,
+  "axes": [
+    {
+      "id": "hr",
+      "short": { "es": "RRHH y normativa", "en": "HR & compliance" },
+      "label": { "es": "Normativa laboral y RRHH", "en": "Employment law and HR" },
+      "value": 5,
+      "note": {
+        "es": "Plan de Igualdad 2026-2030 con 16 medidas en 6 ejes, registro retributivo anual, configuración del convenio de consultoría y revisión del registro horario frente al art. 34.9 del Estatuto de los Trabajadores.",
+        "en": "A 2026-2030 Equality Plan with 16 measures across 6 areas, the yearly pay record, setting up the consultancy collective agreement and reviewing time tracking against Spanish employment law."
+      }
+    },
+    {
+      "id": "automation",
+      "short": { "es": "Automatización", "en": "Automation" },
+      "label": { "es": "Automatización y datos", "en": "Automation and data" },
+      "value": 5,
+      "note": {
+        "es": "Cartas salariales que se generan solas (PDF rellenado, aplanado, sellado y con acuse de recibo), presentaciones masivas desde hojas de cálculo, un panel interno de RRHH en Python y modelos de coste por convenio.",
+        "en": "Salary letters that build themselves (PDF filled, flattened, stamped and with an acknowledgement page), bulk slide decks from spreadsheets, an internal HR dashboard in Python and cost models per collective agreement."
+      }
+    },
+    {
+      "id": "ai",
+      "short": { "es": "IA aplicada", "en": "Applied AI" },
+      "label": { "es": "IA aplicada y gobernanza", "en": "Applied AI and governance" },
+      "value": 4,
+      "note": {
+        "es": "Programo a diario con Claude Code. Al redactar la política de IA de una empresa detecté que su herramienta de selección entraba en la categoría de alto riesgo del Reglamento Europeo de IA, y lo convertí en una hoja de ruta priorizada para ponerla en regla.",
+        "en": "I code with Claude Code every day. While writing a company's AI policy I found that its recruiting tool fell into the EU AI Act's high-risk category, and turned that into a prioritised roadmap to bring it into compliance."
+      }
+    },
+    {
+      "id": "modding",
+      "short": { "es": "Modding", "en": "Modding" },
+      "label": { "es": "Ingeniería inversa y modding", "en": "Reverse engineering and modding" },
+      "value": 4,
+      "note": {
+        "es": "Meter VR en juegos desde fuera, sin tocar sus archivos: un d3d9.dll que se carga junto al juego, un autoload de Godot, plugins de BepInEx. Mis mods corren también en el Steam Frame, sin PC, a través de Proton.",
+        "en": "Adding VR to games from the outside, without touching their files: a d3d9.dll loaded next to the game, a Godot autoload, BepInEx plugins. My mods also run on the Steam Frame, with no PC, through Proton."
+      }
+    },
+    {
+      "id": "audio",
+      "short": { "es": "Audio y DSP", "en": "Audio & DSP" },
+      "label": { "es": "Audio y DSP", "en": "Audio and DSP" },
+      "value": 4,
+      "note": {
+        "es": "Lamek EQ lleva su propio plugin DSP escrito en C. Para afinar sus modos medí con grabaciones en bucle cómo suenan los potenciadores comerciales: graves, cruce entre oídos, compresión.",
+        "en": "Lamek EQ ships its own DSP plugin written in C. To tune its modes I measured with loopback recordings how commercial sound enhancers behave: bass, crossfeed, compression."
+      }
+    },
+    {
+      "id": "product",
+      "short": { "es": "Producto", "en": "Product" },
+      "label": { "es": "Producto y apps de escritorio", "en": "Product and desktop apps" },
+      "value": 4,
+      "note": {
+        "es": "Lamek EQ de principio a fin: app WPF con la ayuda integrada en 6 idiomas, instalador, actualizador con verificación SHA-256 y una web que construye su propio generador.",
+        "en": "Lamek EQ end to end: a WPF app with built-in help in 6 languages, an installer, an updater with SHA-256 checks and a website built by its own generator."
+      }
+    },
+    {
+      "id": "comms",
+      "short": { "es": "Comunicación", "en": "Communication" },
+      "label": { "es": "Comunicación y diseño", "en": "Communication and design" },
+      "value": 4,
+      "note": {
+        "es": "Experiencia en marketing, una suite documental de RRHH rediseñada con identidad de marca unificada, y vídeos y publicaciones para presentar mis propios proyectos.",
+        "en": "Marketing experience, an HR document suite redesigned with a unified brand identity, and videos and posts to present my own projects."
+      }
+    }
+  ]
+}
