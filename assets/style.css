@@ -81,10 +81,14 @@ h3 { font-size: 21px; margin: 0 0 8px; }
 .ring { fill: none; stroke-linecap: round; transition: stroke-width .2s; }
 .ring-hit { fill: none; stroke: transparent; cursor: default; }
 .ring-group:hover .ring, .ring-group.on .ring { stroke-width: 20px; }
-.r-label { fill: var(--sub); font-size: 13px; }
-.r-label tspan.v { fill: var(--text); font-weight: 700; }
-.r-center { fill: var(--text); font-size: 46px; font-weight: 800; letter-spacing: -2px; }
-.r-center-sub { fill: var(--sub); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+.r-center { fill: var(--text); font-size: 52px; font-weight: 800; letter-spacing: -2px; }
+.r-center-sub { fill: var(--sub); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
+.lang-legend { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; font-size: 14.5px; }
+.lang-legend li { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); cursor: default; }
+.lang-legend .sw { width: 22px; height: 6px; border-radius: 3px; flex: none; }
+.lang-legend .ln { flex: 1; color: var(--sub); }
+.lang-legend li:hover .ln { color: var(--text); }
+.lang-legend .lv { font-weight: 700; font-variant-numeric: tabular-nums; }
 :root { --r0: #8c0016; --r1: #b3001b; --r2: #d22a0a; --r3: #e04e06; --r4: #ea6c00; --r5: #8f8f8f; }
 @media (prefers-color-scheme: dark) { :root { --r0: #c1121f; --r1: #e5383b; --r2: #f15a24; --r3: #ff7b1c; --r4: #ffa62b; --r5: #6b6b6b; } }
 .tip { position: absolute; z-index: 3; pointer-events: none; background: var(--text); color: var(--bg); padding: 6px 10px; border-radius: 8px; font-size: 13px; line-height: 1.4; white-space: nowrap; transform: translate(-50%, calc(-100% - 12px)); }

@@ -157,16 +157,24 @@
     var kb = function (b) { return new Intl.NumberFormat(lang, { maximumFractionDigits: 0 }).format(b / 1024) + " KB"; };
     var name = function (l) { return l.name === "other" ? T.other : l.name; };
 
-    var S = 380, C = S / 2, OUTER = 172, STEP = 25, W = 15, SWEEP = 270;
-    var s = svg("svg", { viewBox: "0 0 " + S + " " + S, "aria-hidden": "true", focusable: "false" });
+    // A half circle: each ring runs from the left end, over the top, to the right end (= 100 %).
+    var VW = 400, C = VW / 2, CY = 198, OUTER = 186, STEP = 22, W = 14, SWEEP = 180;
+    var s = svg("svg", { viewBox: "0 0 " + VW + " " + (CY + 10), "aria-hidden": "true", focusable: "false" });
     host.textContent = "";
     host.appendChild(s);
     var tip = document.getElementById("lang-tip");
     var fig = host.closest("figure");
+    var legend = document.getElementById("lang-legend");
+    if (!legend) {
+      legend = el("ul", "lang-legend");
+      legend.id = "lang-legend";
+      host.parentNode.insertBefore(legend, host.nextSibling);
+    }
+    legend.textContent = "";
 
     function point(r, deg) {
-      var a = (deg - 90) * Math.PI / 180;
-      return [C + r * Math.cos(a), C + r * Math.sin(a)];
+      var a = (deg - 180) * Math.PI / 180;
+      return [C + r * Math.cos(a), CY + r * Math.sin(a)];
     }
     function arc(r, deg) {
       var p0 = point(r, 0), p1 = point(r, Math.max(deg, 0.01));
@@ -200,13 +208,18 @@
       g.appendChild(ring);
       var hit = svg("path", { "class": "ring-hit", d: arc(r, SWEEP), "stroke-width": STEP });
       g.appendChild(hit);
-      // Label in the empty top-left quarter, right-aligned against the start of its ring.
-      var t = svg("text", { "class": "r-label", x: C - 12, y: C - r + 4.5, "text-anchor": "end" });
-      var t1 = svg("tspan", {}); t1.textContent = name(l) + "  ";
-      var t2 = svg("tspan", { "class": "v" }); t2.textContent = pct(share);
-      t.appendChild(t1); t.appendChild(t2);
-      g.appendChild(t);
       s.appendChild(g);
+      // Legend under the half circle, outer ring first, with the same colour as its ring.
+      var li = el("li");
+      var sw = el("span", "sw");
+      sw.style.background = ring.getAttribute("stroke");
+      li.appendChild(sw);
+      li.appendChild(el("span", "ln", name(l)));
+      li.appendChild(el("span", "lv", pct(share)));
+      if (l.includes) li.title = l.includes.join(", ");
+      li.addEventListener("pointerenter", function () { chart.rings.forEach(function (x) { x.g.classList.toggle("on", x.g === g); }); });
+      li.addEventListener("pointerleave", hideTip);
+      legend.appendChild(li);
       var len = ring.getTotalLength ? ring.getTotalLength() : 2 * Math.PI * r * deg / 360;
       ring.style.strokeDasharray = len + " " + (len + 40);
       chart.rings.push({ ring: ring, len: len, g: g, i: i });
@@ -214,9 +227,10 @@
       g.addEventListener("pointerleave", hideTip);
       g.addEventListener("pointerdown", function (e) { showTip(e, l, g); });
     });
-    var c1 = svg("text", { "class": "r-center", x: C, y: C + 12, "text-anchor": "middle" });
+    // Centre: sits on the baseline, well inside the innermost ring.
+    var c1 = svg("text", { "class": "r-center", x: C, y: CY - 26, "text-anchor": "middle" });
     c1.textContent = String(d.repos || "");
-    var c2 = svg("text", { "class": "r-center-sub", x: C, y: C + 32, "text-anchor": "middle" });
+    var c2 = svg("text", { "class": "r-center-sub", x: C, y: CY - 4, "text-anchor": "middle" });
     c2.textContent = T.repos;
     s.appendChild(c1); s.appendChild(c2);
     document.addEventListener("pointerdown", function (e) { if (!host.contains(e.target)) hideTip(); });
