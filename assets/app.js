@@ -9,9 +9,9 @@
   var SVGNS = "http://www.w3.org/2000/svg";
 
   var T = {
-    es: { site: "Web", code: "Código", download: "Descargar", demo: "Demo", more: "Más", tech: "Tecnologías",
+    es: { site: "Web", code: "Código", download: "Descargar", demo: "Demo", video: "Tráiler", more: "Más", tech: "Tecnologías",
       empty: "No se han podido cargar los proyectos.", other: "Otros", repos: "repos", updated: "Actualizado el", profile: "Mi perfil en siete ejes" },
-    en: { site: "Website", code: "Code", download: "Download", demo: "Demo", more: "More", tech: "Technologies",
+    en: { site: "Website", code: "Code", download: "Download", demo: "Demo", video: "Trailer", more: "More", tech: "Technologies",
       empty: "The projects could not be loaded.", other: "Other", repos: "repos", updated: "Updated on", profile: "My profile on seven axes" }
   }[lang];
 
@@ -94,7 +94,7 @@
   }
 
   function card(p, i, size) {
-    var a = el("article", "card " + size);
+    var a = el("article", "card " + size + (p.imageFit === "cover" ? " bleed" : ""));
     a.id = "p-" + p.id;
     a.setAttribute("data-reveal", "");
     a.appendChild(media(p, i, size));
@@ -111,7 +111,7 @@
     (p.links || []).forEach(function (l) {
       var text = pick(l.label) || T[l.type] || T.more;
       var x = el("a", null, text);
-      x.href = l.url;
+      x.href = pick(l.url);
       x.rel = "noopener";
       x.setAttribute("aria-label", text + ": " + p.name);
       links.appendChild(x);

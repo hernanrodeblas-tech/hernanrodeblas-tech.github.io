@@ -22,6 +22,30 @@
       ]
     },
     {
+      "id": "the-witness-vr",
+      "name": "El Testigo: The Witness VR",
+      "mark": "TW",
+      "badge": "VR",
+      "featured": true,
+      "imageFit": "cover",
+      "image": "assets/projects/the-witness-vr.jpg",
+      "imageAlt": {
+        "es": "La isla de The Witness vista en VR: un lago en calma que refleja la montaña, las rocas y los rayos láser",
+        "en": "The island of The Witness seen in VR: a still lake reflecting the mountain, the rocks and the laser beams"
+      },
+      "summary": {
+        "es": "Mod de VR no oficial para The Witness: 6DoF, roomscale y puzles que se dibujan a mano con un láser. El juego usa un motor propio sin código público ni herramientas para mods, así que el mod lo corrige en memoria sin tocar sus archivos. Funciona en PC con SteamVR y en el Steam Frame sin PC.",
+        "en": "An unofficial VR mod for The Witness: 6DoF, roomscale and puzzles you draw by hand with a laser. The game runs on an in-house engine with no public source or modding kit, so the mod corrects it in memory without touching its files. It runs on PC through SteamVR and on the Steam Frame without a PC."
+      },
+      "tags": ["C++", "Direct3D 11", "HLSL", "OpenVR", ".NET 8"],
+      "links": [
+        { "type": "site", "url": { "es": "https://hernanrodeblas-tech.github.io/the-witness-vr/", "en": "https://hernanrodeblas-tech.github.io/the-witness-vr/en/" } },
+        { "type": "video", "url": "https://youtu.be/JK9pdVR457I" },
+        { "type": "code", "url": "https://github.com/hernanrodeblas-tech/the-witness-vr" },
+        { "type": "download", "url": "https://github.com/hernanrodeblas-tech/the-witness-vr/releases/latest" }
+      ]
+    },
+    {
       "id": "antichamber-vr",
       "name": "Antichamber VR",
       "mark": "AC",
